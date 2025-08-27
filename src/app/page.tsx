@@ -55,7 +55,7 @@ const AppearanceSettings = () => {
 
         <div className="mb-4 pb-4 border-b border-gray-200">
           <div className="text-black font-semibold mb-1 text-sm">Accent color</div>
-          <div className="text-gray-500 text-xs mb-3">Pick your platform's main color</div>
+          <div className="text-gray-500 text-xs mb-3">Pick your platform&apos;s main color</div>
           
           <div className="flex gap-2">
             <div className="w-5 h-5 bg-red-400 rounded-full cursor-pointer hover:scale-110 transition-transform"></div>
